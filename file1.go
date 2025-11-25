@@ -2,7 +2,7 @@ package main
 
 import (
     "fmt"
-    "github.com/yourusername/project/file2"
+    "github.com/shritej1808/project/file2"
 )
 
 // Exported variable
